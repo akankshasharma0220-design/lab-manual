@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website Navigation</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 20px;
+        }
+        .container {
+            border: 1px solid #333;
+            padding: 8px;
+        }
+        header {
+            background-color: #d3d3d3;
+            text-align: center;
+            padding: 12px;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        header span {
+            color: red;
+        }
+        nav {
+            margin-bottom: 8px;
+        }
+        nav a {
+            display: inline-block;
+            text-decoration: none;
+            color: #4b0082;
+            padding: 6px 10px;
+            margin-right: 6px;
+            font-size: 0.95rem;
+        }
+        .nav-primary a {
+            background-color: #add8e6;
+        }
+        .nav-secondary a {
+            background-color: #90ee90;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            My <span>Website</span> Navigation
+        </header>
+
+        <nav class="nav-primary">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <nav class="nav-secondary">
+            <a href="#dashboard">Dashboard</a>
+            <a href="#profile">Profile</a>
+            <a href="#messages">Messages</a>
+            <a href="#logout">Logout</a>
+        </nav>
+    </div>
+
+</body>
+</html>

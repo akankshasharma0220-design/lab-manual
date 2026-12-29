@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Room Booking Form</title>
+    <style>
+        body {
+            font-family: "Times New Roman", Times, serif;
+            margin: 30px;
+        }
+        .form-box {
+            width: 420px;
+            margin: auto;
+            padding: 20px 28px;
+            border: 2px solid #000;
+            text-align: center;
+        }
+        h2 {
+            margin-top: 0;
+            margin-bottom: 18px;
+        }
+        .row {
+            margin-bottom: 10px;
+        }
+        label {
+            display: inline-block;
+            width: 120px;
+            text-align: right;
+            margin-right: 6px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        select {
+            width: 180px;
+            padding: 3px;
+            box-sizing: border-box;
+        }
+        input[type="number"] {
+            width: 70px;
+            padding: 3px;
+        }
+        .requests-group {
+            margin-top: 12px;
+            margin-bottom: 14px;
+        }
+        .requests-group label {
+            display: block;
+            width: auto;
+            text-align: center;
+            margin: 0 0 6px 0;
+        }
+        textarea {
+            width: 95%;
+            height: 75px;
+            resize: vertical;
+        }
+        .buttons button {
+            padding: 4px 10px;
+            margin: 0 3px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-box">
+        <h2>Hotel Room Booking Form</h2>
+
+        <form action="#" method="post">
+            <div class="row">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+            </div>
+
+            <div class="row">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="row">
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+
+            <div class="row">
+                <label for="checkin">Check-in Date:</label>
+                <input type="date" id="checkin" name="checkin" required>
+            </div>
+
+            <div class="row">
+                <label for="checkout">Check-out Date:</label>
+                <input type="date" id="checkout" name="checkout" required>
+            </div>
+
+            <div class="row">
+                <label for="roomtype">Room Type:</label>
+                <select id="roomtype" name="roomtype">
+                    <option value="single" selected>Single Room</option>
+                    <option value="double">Double Room</option>
+                    <option value="deluxe">Deluxe Room</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <label for="guests">Number of Guests:</label>
+                <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+            </div>
+
+            <div class="requests-group">
+                <label for="requests">Special Requests:</label>
+                <textarea id="requests" name="requests"></textarea>
+            </div>
+
+            <div class="buttons">
+                <button type="submit">Book Now</button>
+                <button type="reset">Reset Form</button>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

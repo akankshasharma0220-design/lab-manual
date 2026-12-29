@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            background-color: #ffffff;
+            color: #111;
+        }
+        .browser-frame {
+            border: 2px solid #222;
+            min-height: 460px;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar {
+            background-color: #222222;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 28px;
+            font-family: Arial, sans-serif;
+        }
+        .brand {
+            font-size: 1.35rem;
+            font-weight: bold;
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 28px;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links a {
+            color: #f1f1f1;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 0.95rem;
+        }
+        .nav-actions a {
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .hero {
+            padding: 18px 20px;
+        }
+        .hero h1 {
+            margin: 0 0 4px;
+            font-size: 1.55rem;
+            font-weight: bold;
+        }
+        .hero p {
+            margin: 0;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="browser-frame">
+        <header class="navbar">
+            <a href="#" class="brand">ShopEase</a>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#deals">Deals</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#cart">Cart &#128722;</a>
+                <a href="#login">Login</a>
+            </div>
+        </header>
+
+        <main class="hero">
+            <h1>Welcome to ShopEase!</h1>
+            <p>Your one-stop destination for all shopping needs.</p>
+        </main>
+    </div>
+
+</body>
+</html>

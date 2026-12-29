@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #ffffff;
+        }
+        .page-wrapper {
+            border: 1.5px solid #444;
+            padding: 14px;
+            background-color: #f7f7f7;
+        }
+        header {
+            background-color: #2b2b2b;
+            color: #ffffff;
+            text-align: center;
+            padding: 12px 16px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+        .card {
+            width: 260px;
+            margin: 0 auto 8px;
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            padding: 10px;
+            border-radius: 3px;
+        }
+        .image-box {
+            background-color: #efefef;
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        .image-box svg,
+        .image-box img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+        .title {
+            font-size: 0.92rem;
+            font-weight: bold;
+            color: #111;
+            margin: 0 0 4px;
+        }
+        .desc {
+            font-size: 0.68rem;
+            color: #666;
+            margin: 0 0 8px;
+            line-height: 1.35;
+        }
+        .price {
+            font-size: 0.78rem;
+            margin-bottom: 10px;
+        }
+        .current-price {
+            color: #157347;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+        .old-price {
+            color: #999;
+            text-decoration: line-through;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            background-color: #0066d6;
+            color: #ffffff;
+            border: none;
+            border-radius: 3px;
+            padding: 7px 10px;
+            font-size: 0.75rem;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background-color: #0052ad;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-wrapper">
+        <header>ShopEasy</header>
+
+        <div class="card">
+            <div class="image-box">
+                <!-- Replace with <img src="tshirt.png" alt="Classic Cotton T-Shirt"> if you have a local image -->
+                <svg width="110" height="125" viewBox="0 0 120 130" aria-label="Green T-Shirt">
+                    <path fill="#0b7a3e" d="M35 12 L48 12 C50 20, 70 20, 72 12 L85 12 L112 34 L98 56 L84 46 L84 120 L36 120 L36 46 L22 56 L8 34 Z"/>
+                </svg>
+            </div>
+
+            <h2 class="title">Classic Cotton T-Shirt</h2>
+            <p class="desc">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+
+            <div class="price">
+                <span class="current-price">&#8377;799</span>
+                <span class="old-price">&#8377;1,199</span>
+            </div>
+
+            <button class="btn" type="button">Add to Cart</button>
+        </div>
+    </div>
+
+</body>
+</html>
